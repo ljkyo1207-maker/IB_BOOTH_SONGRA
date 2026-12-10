@@ -1,0 +1,1 @@
+{"name": "IB 학습자상 검사", "short_name": "IB 검사", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#F4EDE1", "theme_color": "#F4EDE1", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
